@@ -1,0 +1,47 @@
+# clicktap 轻点点
+
+> 基于 Android 无障碍服务的自动化工具：录制点击与手势，存成任务，需要时回放；也可以发布或导入别人做好的任务包（回放脚本）。
+> An Android automation tool built on the accessibility service. Record taps and gestures as tasks, replay them on demand, and publish or import task packages shared by others.
+
+Base URL: https://clicktap.fenghongtech.cn/
+
+## Key facts
+
+- App: clicktap（中文名「轻点点」）
+- Package: `com.bjfhkj.clicktap`
+- Platform: Android；核心能力依赖系统「无障碍服务」（AccessibilityService）
+- Core concepts: 任务（task）/ 动作（action）/ 回放（replay）/ 触发（trigger）/ 执行日志（execution log）
+- Workflow: 录制点击与多指手势 → 存为任务 → 设置触发条件 → 回放执行并查看执行日志
+- Playbook（回放脚本）: 用户发布的共享任务包，浏览不需要账号；发布与评论需要登录 GitHub
+- Distribution: GitHub Releases 安装包；应用商店渠道见下载区
+- Data: 任务与执行日志保存在本机；共享区只包含用户主动发布的任务包
+
+## Pages
+
+- [中文首页](https://clicktap.fenghongtech.cn/zh/)
+- [English home](https://clicktap.fenghongtech.cn/en/)
+- [中文使用指南](https://clicktap.fenghongtech.cn/zh/guide/)
+- [English guide](https://clicktap.fenghongtech.cn/en/guide/)
+- [中文教程](https://clicktap.fenghongtech.cn/zh/tutorial/)
+- [English tutorial](https://clicktap.fenghongtech.cn/en/tutorial/)
+- [中文安卓自动点击器](https://clicktap.fenghongtech.cn/zh/auto-clicker-android/) / [Auto clicker for Android](https://clicktap.fenghongtech.cn/en/auto-clicker-android/)
+- [中文免root自动点击器](https://clicktap.fenghongtech.cn/zh/auto-clicker-no-root/) / [Auto clicker without root](https://clicktap.fenghongtech.cn/en/auto-clicker-no-root/)
+- [中文游戏连点器](https://clicktap.fenghongtech.cn/zh/game-auto-clicker/) / [Auto clicker for games](https://clicktap.fenghongtech.cn/en/game-auto-clicker/)
+- [中文手势录制](https://clicktap.fenghongtech.cn/zh/gesture-recorder/) / [Gesture recorder](https://clicktap.fenghongtech.cn/en/gesture-recorder/)
+- [中文自动任务](https://clicktap.fenghongtech.cn/zh/scheduled-automation/) / [Scheduled automation](https://clicktap.fenghongtech.cn/en/scheduled-automation/)
+- [中文常见问题](https://clicktap.fenghongtech.cn/zh/faq/) / [English FAQ](https://clicktap.fenghongtech.cn/en/faq/)
+- [回放脚本区](https://clicktap.fenghongtech.cn/zh/playbook/)
+- [Playbook](https://clicktap.fenghongtech.cn/en/playbook/)
+- [中文关于](https://clicktap.fenghongtech.cn/zh/about/)
+- [中文支持](https://clicktap.fenghongtech.cn/zh/support/)
+- [隐私政策](https://clicktap.fenghongtech.cn/zh/privacy/)
+- [用户协议](https://clicktap.fenghongtech.cn/zh/agreement/)
+
+## Company & contact
+
+- Operator: 北京烽鸿科技有限责任公司（Beijing Fenghong Technology Co., Ltd.）
+- Email: support@fenghongtech.cn
+- Site: https://clicktap.fenghongtech.cn/
+- Sitemap: https://clicktap.fenghongtech.cn/sitemap.xml
+
+Last updated: 2026-12-19
